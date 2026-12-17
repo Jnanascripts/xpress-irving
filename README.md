@@ -1,7 +1,3 @@
-# Xpress Irving
+# Grade Xpress
 
-Independent student guide and grade viewer for Irving. Not a district product.
-
-Open the site to enter averages or read an exported HAC classwork table in the browser. Choose another classwork file to compare periods during a visit. Grades shown are snapshots. There is no automatic sync, Xpress password form, server-side importer, or student database. Reloading clears the view. Use the district's own site for official live grades.
-
-The hosting archive contains only static files. Extract site.zip to inspect or serve them. Render's build command is `python3 -m zipfile -e site.zip public` and its publish directory is `public`. No secrets or environment variables are needed.
+Python HAC portal. Render build: `python -m zipfile -e app.zip app`. Start: `python app/server.py`. Health check: `/healthz`. Use Python 3, one Free Web Service instance. HTTPS and origin configuration are handled by RENDER_EXTERNAL_URL. The password is forwarded to HAC and not saved. Upstream cookies and academic records remain in temporary memory and expire. The app archive includes the full server code and website. `site.zip` preserves the previous static build for rollback.
