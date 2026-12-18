@@ -1,5 +1,7 @@
-# Grade Xpress
+# Xpress Irving
 
-Independent student dashboard. Sign in only at the district HAC website. Open saved school records locally with Import records, or enter class averages manually. Imported records stay in browser session storage. Clear them before leaving a shared device. Personal tasks, notes, saved plans and appearance preferences remain in the browser.
+Independent student guide and grade viewer for Irving. Not a district product.
 
-Render builds with python -m zipfile -e app.zip app and starts python app/server.py. Health check /healthz. Only static files are served. The previous static build is archived in site.zip.
+Open the site to enter averages or read an exported HAC classwork table in the browser. Choose another classwork file to compare periods during a visit. Grades shown are snapshots. There is no automatic sync, Xpress password form, server-side importer, or student database. Reloading clears the view. Use the district's own site for official live grades.
+
+The hosting archive contains only static files. Extract site.zip to inspect or serve them. Render's build command is `python3 -m zipfile -e site.zip public` and its publish directory is `public`. No secrets or environment variables are needed.
